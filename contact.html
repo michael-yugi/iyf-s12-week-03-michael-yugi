@@ -3,50 +3,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Me | My Portfolio</title>
+    <meta name="description" content="Contact Michael Yugi for opportunities in web development, AI training, software testing and healthcare assistance.">
+    <title>Contact | Michael Yugi</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <header>
-        <h1>Contact Me</h1>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="projects-grid.html">Projects</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-    </header>
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">MY<span>.</span></a>
 
-    <main class="contact-container">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
 
-        <section class="contact-form">
-            <h2>Send Me a Message</h2>
-            <p>Have a question or want to work with me? Send me a message.</p>
+        <a href="contact.html" class="nav-button">Let's Connect</a>
+    </nav>
+</header>
 
-            <form>
-                <label for="name">Full Name</label>
-                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+<main>
 
-                <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+    <section class="about-hero section">
+        <p class="section-label">GET IN TOUCH</p>
+        <h1>Let's <span>Connect</span></h1>
+        <p class="about-intro">
+            I am open to professional opportunities, collaborations and
+            meaningful connections in technology and healthcare.
+        </p>
+    </section>
 
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+    <section class="section contact-section">
 
-                <button type="submit">Send Message</button>
-            </form>
-        </section>
+        <div class="section-heading">
+            <p class="section-label">CONTACT INFORMATION</p>
+            <h2>Reach Out to Me</h2>
+        </div>
 
-        <aside class="contact-info">
-            <h2>Contact Information</h2>
-            <p><strong>Email:</strong> michaelyugi598@gmail.com</p>
-            <p><strong>Location:</strong> Kenya</p>
-            <p><strong>Timezone:</strong> East Africa Time (EAT, UTC+3)</p>
-            <p><strong>GitHub:</strong> <a href="https://github.com/michael-yugi" target="_blank">Visit my GitHub</a></p>
-        </aside>
+        <div class="contact-grid">
 
-    </main>
+            <article class="contact-card">
+                <div class="card-icon">💻</div>
+                <h3>GitHub</h3>
+                <p>Explore my programming projects and development work.</p>
+                <a href="https://github.com/michael-yugi" target="_blank" rel="noopener noreferrer">
+                    Visit GitHub
+                </a>
+            </article>
+
+            <article class="contact-card">
+                <div class="card-icon">💼</div>
+                <h3>LinkedIn</h3>
+                <p>Connect with me professionally and explore opportunities.</p>
+                <a href="https://www.linkedin.com/in/michael%20yugi/" target="_blank" rel="noopener noreferrer">
+                    Visit LinkedIn
+                </a>
+            </article>
+
+            <article class="contact-card">
+                <div class="card-icon">𝕏</div>
+                <h3>X (Twitter)</h3>
+                <p>Follow my updates, interests and learning journey.</p>
+                <a href="https://x.com/michaelyugi1" target="_blank" rel="noopener noreferrer">
+                    Visit X
+                </a>
+            </article>
+
+        </div>
+
+    </section>
+
+    <section class="contact-banner">
+        <h2>Let's Work Together</h2>
+        <p>
+            Whether you have a job opportunity, a project idea or a
+            professional collaboration in mind, I would be glad to connect.
+        </p>
+        <a href="https://github.com/michael-yugi" class="primary-button"
+           target="_blank" rel="noopener noreferrer">
+            Connect With Me
+        </a>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Michael Yugi. All Rights Reserved.</p>
+    <p>Technology • Healthcare • Innovation</p>
+</footer>
 
 </body>
 </html>
