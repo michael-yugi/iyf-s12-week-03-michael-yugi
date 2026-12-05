@@ -4,7 +4,7 @@ Welcome to my Week 03 Web Development project! This repository contains my perso
 
 ## 🌐 Live Demo
 
-[View My Live Portfolio](https://michael-yugi.github.io/iyf-s12-week-03-michaelyugi/)
+[[View My Live Portfolio](https://michael-yugi.github.io/iyf-s12-week-03-michaelyugi/)]
 
 ## ✨ Features
 
